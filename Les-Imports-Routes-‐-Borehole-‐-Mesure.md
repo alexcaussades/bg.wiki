@@ -10,7 +10,7 @@ L'import des mesures et compatible avec l'ensemble des biogaz GEOTECH / QED (Bio
 
 ### Borehole 
 
-Le fichier `Borehole.xml` et disponible sur [le site icebrg](https://icebrg.servicesbe.fr/login.php) 
+Le fichier `Borehole.xml` et disponible avec le Logiciel GAM Gas Analyser Manager Software
 
 ### Route
 L'import des routes s'effectue avec Logiciel GAM Gas Analyser Manager Software
